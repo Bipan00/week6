@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "WorkShop 6": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
